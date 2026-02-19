@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  display: grid;
+  place-items: center;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+.container {
+  text-align: center;
+}
+
+#toggle-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 1px solid #1f2937;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+#toggle-btn:hover {
+  background: #e5e7eb;
+}
